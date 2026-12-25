@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"PASS with 24 valid records","PASS: CSV validation successful. Records validated: 24",PASS,"Docker normal run output"
+T02,Empty input,"Reject empty CSV with exit code 1","FAIL: CSV file is empty. Exit code: 1",PASS,"Docker empty.csv test output"
+T03,Negative duration,"Reject negative duration with exit code 1","FAIL: duration_seconds cannot be negative in row 2. Exit code: 1",PASS,"Docker invalid.csv test output"
